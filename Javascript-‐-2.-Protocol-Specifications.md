@@ -436,5 +436,3 @@ class UniversalAgent extends AbstractUniversalAgent {
 If you wish to contribute to community based components, [mixins](https://github.com/blueraai/universal-intelligence/blob/main/universal_intelligence/www/community/models/__utils__/mixins) are made available to allow quickly bootstrapping new `Universal Models`.
 
 > See *Community>Development* section below for additional information.
-
-</details>
