@@ -6,6 +6,10 @@
     <a href="https://discord.gg/7g9SrEc5yT"><img alt="Discord" src="https://img.shields.io/badge/Join-Discord-7289DA?logo=discord&logoColor=white&color=4911ff"></a>
 </p>
 
+> Would you rather [**chat with our docs**](https://wiki.bluera.ai)? 💬
+> 
+> *Note: AI responses may include mistakes. Refer to the documentation below for sample code.*
+
 ## Overview
 
 `Universal Intelligence` (aka `UIN`) aims to **make AI development accessible to everyone** through a **simple interface**, which can *optionally* be *customized* to **grow with you as you learn**, up to production readiness. 
