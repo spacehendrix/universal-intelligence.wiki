@@ -8,7 +8,7 @@
 
 > Would you rather [**chat with our docs**](https://wiki.bluera.ai)? 💬
 > 
-> *Note: AI responses may include mistakes. Refer to the documentation below for sample code.*
+> *Note: AI responses may include mistakes. Refer to this documentation for sample code.*
 
 ## Overview
 
