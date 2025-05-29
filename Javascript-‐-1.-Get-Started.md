@@ -14,7 +14,7 @@ huggingface-cli login
 #### 🧠 Simple model
 
 ```js
-import { Model } from "universalintelligence" // (or in the cloud) RemoteModel
+import { Model } from "universalintelligence" // (or in the cloud) RemoteModel [free], PaidRemoteModel [paid, higher perf]
 
 const model = new Model() // (or in the cloud) new RemoteModel({ credentials: 'openrouter-api-key' })
 const [result, logs] = await model.process("Hello, how are you?")
