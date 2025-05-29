@@ -14,7 +14,7 @@ huggingface-cli login
 #### 🧠 Simple model
 
 ```python
-from universal_intelligence import Model # (or in the cloud) RemoteModel
+from universal_intelligence import Model # (or in the cloud) RemoteModel [free], PaidRemoteModel [paid, higher perf]
 
 model = Model() # (or in the cloud) RemoteModel(credentials='openrouter-api-key')
 result, logs = model.process("Hello, how are you?")
