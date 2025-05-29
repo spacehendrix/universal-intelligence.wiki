@@ -84,7 +84,8 @@ const model = new Model({
     //     torch_dtype="auto"
     //     device_map="auto"
     //     ...
-    // }
+    // },
+    // "disableMemorySafety": false
   },
   verbose: true // (or) string describing the log level
 })
