@@ -68,7 +68,13 @@ Preview:
 
 ### Playground
 
-A ready-made playground is available to help familiarize yourself with the protocols and components.
+#### Online
+
+An online [**Google Colab Playground**](https://colab.research.google.com/drive/19RasWzFIZkbHeWDLGk9s2Tq8_Ws2G4O_?usp=sharing) is now available!
+
+#### Local
+
+A ready-made playground is also available locally to help familiarize yourself with the protocols and components.
 
 ```sh
 python -m playground.example 
