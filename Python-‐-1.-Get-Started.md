@@ -1,5 +1,7 @@
 ## Get Started
 
+> An online [**Google Colab Playground**](https://colab.research.google.com/drive/19RasWzFIZkbHeWDLGk9s2Tq8_Ws2G4O_?usp=sharing) is now available to help introduce you to making AI applications using **Universal Intelligence**! ⚡
+
 Get familiar with the composable building blocks, using the default **community components**.
 
 ```sh
