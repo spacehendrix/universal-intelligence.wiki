@@ -1,5 +1,6 @@
 ## Get Started 
 
+> An online [**CodePen Playground**](https://codepen.io/bluera/pen/dPoNNEz) is now available to help introduce you to making AI applications using **Universal Intelligence**! ⚡
 
 Get familiar with the composable building blocks, using the default **community components**.
 
@@ -40,15 +41,21 @@ import { Model, Tool, Agent, OtherAgent } from "universalintelligence"
 
 const agent = new Agent(
   // {
-  //    model: Model(),                 // customize or share 🧠 across [🤖,🤖,🤖,..]
-  //    expandTools: [Tool()],          // expand 🔧 set
-  //    expandTeam: [OtherAgent()]      // expand 🤖 team
+  //    model: new Model(),                 // customize or share 🧠 across [🤖,🤖,🤖,..]
+  //    expandTools: [new Tool()],          // expand 🔧 set
+  //    expandTeam: [new OtherAgent()]      // expand 🤖 team
   // }
 )
-const [result, logs] = await agent.process("Please print 'Hello World' to the console", { extraTools: [Tool()] })
+const [result, logs] = await agent.process("Please print 'Hello World' to the console", { extraTools: [new Tool()] })
 ```
 
 ### Playground
+
+#### Online
+
+An online [**CodePen Playground**](https://codepen.io/bluera/pen/dPoNNEz) is now available!
+
+#### Local
 
 A ready-made playground is available to help familiarize yourself with the protocols and components.
 
