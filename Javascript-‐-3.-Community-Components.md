@@ -71,12 +71,12 @@ const Agent = universalintelligence.community.agents.Agent
 
 const agent = new Agent(
   // {
-  //    model: Model(),                 // customize or share 🧠 across [🤖,🤖,🤖,..]
-  //    expandTools: [Tool()],          // expand 🔧 set
-  //    expandTeam: [OtherAgent()]      // expand 🤖 team
+  //    model: new Model(),                 // customize or share 🧠 across [🤖,🤖,🤖,..]
+  //    expandTools: [new Tool()],          // expand 🔧 set
+  //    expandTeam: [new OtherAgent()]      // expand 🤖 team
   // }
 )
-const [result, logs] = await agent.process("Please print 'Hello World' to the console", { extraTools: [Tool()] })
+const [result, logs] = await agent.process("Please print 'Hello World' to the console", { extraTools: [new Tool()] })
 ```
 
 > View [Universal Intelligence Protocols](https://github.com/blueraai/universal-intelligence/blob/main/README_WEB.md) for additional information.
@@ -434,7 +434,7 @@ const [result, logs] = await agent.process("Please print 'Hello World' to the co
 |------|------|-------------|-----------|
 | *Simple Printer* | `SimplePrinter` | Prints a given text to the console | `prefix?: string`: Optional prefix for log messages |
 | *Simple Error Generator* | `SimpleErrorGenerator` | Raises an error with optional custom message | `prefix?: string`: Optional prefix for error messages |
-| *API Caller* | `ApiCaller` | Makes HTTP requests to configured API endpoints | `url: string`: URL for the API<br>`method?: string`: HTTP method (GET, POST, PUT, DELETE, PATCH)<br>`body?: object`: Request body for POST/PUT/PATCH requests<br>`params?: object`: Query parameters<br>`headers?: object`: Additional headers to include<br>`timeout?: number`: Request timeout in seconds |
+| *API Caller* | `APICaller` | Makes HTTP requests to configured API endpoints | `url: string`: URL for the API<br>`method?: string`: HTTP method (GET, POST, PUT, DELETE, PATCH)<br>`body?: object`: Request body for POST/PUT/PATCH requests<br>`params?: object`: Query parameters<br>`headers?: object`: Additional headers to include<br>`timeout?: number`: Request timeout in seconds |
 
 #### Agents
 
